@@ -1,0 +1,46 @@
+[
+  {
+    "id": "1",
+    "slug": "torikazu-app",
+    "title": "取り数管理アプリ",
+    "description": "製造業向けの取り数管理システム。MVP→v1.1への改善実績。",
+    "longDescription": "中小製造業の現場で手書き管理されていた取り数データをデジタル化。非エンジニアでも簡単に入力・確認できるシンプルなUIを設計しました。MVPから段階的に機能追加し、現場のフィードバックを反映してv1.1へ改善。手作業による集計ミスを削減し、業務効率を向上させました。",
+    "image": "/images/projects/placeholder.png",
+    "images": [
+      "/images/projects/placeholder.png"
+    ],
+    "technologies": ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
+    "demoUrl": "",
+    "githubUrl": "",
+    "featured": true,
+    "date": "2025-12"
+  },
+  {
+    "id": "2",
+    "slug": "kintai-kanri",
+    "title": "勤怠管理システム",
+    "description": "シンプルな勤怠管理ツール。打刻からレポート生成まで対応。",
+    "longDescription": "中小企業向けの勤怠管理システム。複雑な機能を避け、打刻、集計、レポート生成に特化しました。管理者と従業員それぞれに最適化されたUIで、誰でも迷わず使える設計です。エクセル管理から脱却し、リアルタイムでの勤怠確認を実現しました。",
+    "image": "/images/projects/placeholder.png",
+    "images": [],
+    "technologies": ["Next.js", "Python", "FastAPI", "PostgreSQL"],
+    "demoUrl": "",
+    "githubUrl": "",
+    "featured": true,
+    "date": "2026-01"
+  },
+  {
+    "id": "3",
+    "slug": "efficiency-tools",
+    "title": "AI効率化ツール群",
+    "description": "Claude APIを活用した各種業務効率化ツールのコレクション。",
+    "longDescription": "Claude APIを活用した業務効率化ツール群。文書要約、データ整形、レポート生成など、日常業務を自動化します。非エンジニアでも使えるシンプルなインターフェースで、AI活用の敷居を下げました。中小企業の様々な業務プロセスに適用可能です。",
+    "image": "/images/projects/placeholder.png",
+    "images": [],
+    "technologies": ["Python", "Claude API", "Streamlit", "Pandas"],
+    "demoUrl": "",
+    "githubUrl": "",
+    "featured": false,
+    "date": "2025-11"
+  }
+]

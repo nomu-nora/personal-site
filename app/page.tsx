@@ -1,14 +1,17 @@
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-24">
+    <div className="container mx-auto px-4 py-16 max-w-7xl">
       <div className="text-center">
-        <h1 className="text-4xl font-bold mb-4">
-          Welcome to My Portfolio
+        <h1 className="text-4xl md:text-5xl font-bold mb-6">
+          Home Page
         </h1>
-        <p className="text-xl text-gray-600 dark:text-gray-400">
-          Under construction...
+        <p className="text-xl text-muted-foreground mb-8">
+          Phase 1: 基盤構築完了 🏗️
+        </p>
+        <p className="text-lg text-muted-foreground">
+          Phase 2でHero, About, Skills, Featured Projects, CTAセクションを実装予定
         </p>
       </div>
-    </main>
+    </div>
   );
 }
