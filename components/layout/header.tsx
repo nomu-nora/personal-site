@@ -9,10 +9,10 @@ export default function Header() {
   // /projects/[slug] のみマッチ（/projects は除外）
   const isProjectDetailPage = pathname?.startsWith("/projects/") && pathname !== "/projects";
 
-  return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto px-4 h-16 flex items-center justify-between max-w-7xl">
-        {isProjectDetailPage ? (
+  if (isProjectDetailPage) {
+    return (
+      <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+        <div className="container mx-auto px-4 h-16 flex items-center max-w-7xl">
           <Link
             href="/"
             className="flex items-center gap-2 font-medium hover:text-primary transition-colors"
@@ -20,14 +20,18 @@ export default function Header() {
             <span className="text-xl">🏠</span>
             <span>ホームに戻る</span>
           </Link>
-        ) : (
-          <>
-            <Link href="/" className="font-bold text-xl hover:text-primary transition-colors">
-              野村 幸平
-            </Link>
-            <Navigation />
-          </>
-        )}
+        </div>
+      </header>
+    );
+  }
+
+  return (
+    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
+      <div className="container mx-auto px-4 h-16 flex items-center justify-between max-w-7xl">
+        <Link href="/" className="font-bold text-xl hover:text-primary transition-colors">
+          野村 幸平
+        </Link>
+        <Navigation />
       </div>
     </header>
   );
