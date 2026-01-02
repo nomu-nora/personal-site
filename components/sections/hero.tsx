@@ -11,9 +11,9 @@ export default function Hero() {
           <span className="text-primary">AIで創出する。</span>
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground mb-12 leading-relaxed">
-          AI効率化ツール開発を専門とするエンジニア、野村 幸平のポートフォリオ。<br />
+          AI効率化ツール開発を専門とするエンジニア、野村 幸平。<br />
           複雑な業務をシンプルに、属人化した作業を自動に。<br />
-          貴社の成長を加速させる最適なソリューションを提供します。
+          貴社の成長を加速させる最適なツールを提供します。
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <Button asChild size="lg">

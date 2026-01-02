@@ -5,23 +5,23 @@ export default function Services() {
   const services = [
     {
       id: "s1",
-      title: "AI自動化ワークフロー",
+      title: "業務の自動化",
       description:
-        "定型業務、請求書処理、データ入力作業をAIで自動化し、人的ミスをゼロにします。",
+        "定型業務、請求書処理、データ入力作業を自動化し、人的ミスをなくします。",
       icon: "⚡",
     },
     {
       id: "s2",
-      title: "カスタムAIチャットボット",
+      title: "AIチャット対応",
       description:
-        "社内ナレッジや顧客対応を最適化する、貴社専用のインテリジェントなチャットUIを構築します。",
+        "社内のノウハウや顧客対応を、御社専用のAIチャットで効率化します。",
       icon: "💬",
     },
     {
       id: "s3",
-      title: "データ分析・可視化AI",
+      title: "データ分析",
       description:
-        "散らばったデータをAIが要約・分析。経営判断に必要なインサイトをリアルタイムで提供します。",
+        "散らばったデータをAIが要約・分析。経営判断に必要な情報をすぐに提供します。",
       icon: "📊",
     },
   ];
@@ -31,7 +31,7 @@ export default function Services() {
       <div className="max-w-6xl mx-auto">
         <div className="mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            業務効率化ソリューション
+            できること
           </h2>
           <div className="w-20 h-1 bg-primary opacity-50"></div>
         </div>

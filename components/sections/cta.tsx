@@ -7,12 +7,13 @@ export default function CTA() {
     <SectionWrapper className="bg-primary text-primary-foreground">
       <div className="max-w-4xl mx-auto text-center space-y-8">
         <h2 className="text-3xl md:text-4xl font-bold">
-          業務効率化のご相談はお気軽に
+          新しい効率化の形を、<br />
+          一緒に作りましょう。
         </h2>
 
         <p className="text-lg md:text-xl opacity-90">
-          あなたのビジネスに最適なAI効率化ソリューションを一緒に考えましょう。<br />
-          まずはお気軽にお問い合わせください。
+          技術的な質問から具体的な開発相談まで、お気軽にお問い合わせください。<br />
+          通常、24時間以内に返信いたします。
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
