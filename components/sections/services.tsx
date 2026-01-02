@@ -29,11 +29,11 @@ export default function Services() {
   return (
     <SectionWrapper id="services">
       <div className="max-w-6xl mx-auto">
-        <div className="mb-16">
+        <div className="mb-16 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
             できること
           </h2>
-          <div className="w-20 h-1 bg-primary opacity-50"></div>
+          <div className="w-20 h-1 bg-primary opacity-50 mx-auto"></div>
         </div>
 
         <div className="grid md:grid-cols-3 gap-8">
