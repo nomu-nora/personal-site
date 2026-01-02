@@ -6,7 +6,8 @@ import Navigation from "./navigation";
 
 export default function Header() {
   const pathname = usePathname();
-  const isProjectDetailPage = pathname?.startsWith("/projects/");
+  // /projects/[slug] のみマッチ（/projects は除外）
+  const isProjectDetailPage = pathname?.startsWith("/projects/") && pathname !== "/projects";
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
