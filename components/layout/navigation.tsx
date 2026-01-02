@@ -7,7 +7,7 @@ import { cn } from "@/lib/utils";
 const navItems = [
   { href: "/", label: "ホーム" },
   { href: "/#services", label: "サービス" },
-  { href: "/projects", label: "実績" },
+  { href: "/#projects", label: "実績" },
   { href: "/#contact", label: "お問い合わせ" },
 ];
 
@@ -18,7 +18,7 @@ export default function Navigation() {
     <nav className="flex items-center gap-6">
       {navItems.map((item) => {
         const isActive = pathname === item.href ||
-          (item.href === "/projects" && pathname?.startsWith("/projects"));
+          (item.href === "/#projects" && pathname?.startsWith("/projects"));
 
         return (
           <Link
