@@ -1,14 +1,32 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import Navigation from "./navigation";
 
 export default function Header() {
+  const pathname = usePathname();
+  const isProjectDetailPage = pathname?.startsWith("/projects/");
+
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container mx-auto px-4 h-16 flex items-center justify-between max-w-7xl">
-        <Link href="/" className="font-bold text-xl hover:text-primary transition-colors">
-          野村 幸平
-        </Link>
-        <Navigation />
+        {isProjectDetailPage ? (
+          <Link
+            href="/"
+            className="flex items-center gap-2 font-medium hover:text-primary transition-colors"
+          >
+            <span className="text-xl">🏠</span>
+            <span>ホームに戻る</span>
+          </Link>
+        ) : (
+          <>
+            <Link href="/" className="font-bold text-xl hover:text-primary transition-colors">
+              野村 幸平
+            </Link>
+            <Navigation />
+          </>
+        )}
       </div>
     </header>
   );
