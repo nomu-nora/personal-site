@@ -4,7 +4,7 @@ import Header from "@/components/layout/header";
 import Footer from "@/components/layout/footer";
 
 export const metadata: Metadata = {
-  title: "野村 浩平 | AI効率化エンジニア",
+  title: "野村 幸平 | AI効率化エンジニア",
   description: "中小企業向けAI効率化ツール開発。非エンジニアでも導入可能な業務効率化ソリューションを提供。",
 };
 

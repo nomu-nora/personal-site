@@ -2,7 +2,7 @@ import ProjectCard from "@/components/common/project-card";
 import { getAllProjects } from "@/lib/projects";
 
 export const metadata = {
-  title: "Projects | 野村 浩平",
+  title: "実績 | 野村 幸平",
   description: "プロジェクト一覧。中小企業向けAI効率化ツール開発の実績をご紹介します。",
 };
 
@@ -12,8 +12,8 @@ export default async function ProjectsPage() {
   return (
     <div className="container mx-auto px-4 py-16 max-w-7xl">
       <div className="text-center mb-12">
-        <h1 className="text-4xl md:text-5xl font-bold mb-6">
-          Projects
+        <h1 className="text-3xl md:text-4xl font-bold mb-6">
+          開発実績
         </h1>
         <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
           これまでに手がけたプロジェクトの一覧です。<br />

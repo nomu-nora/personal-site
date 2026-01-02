@@ -5,9 +5,10 @@ import { usePathname } from "next/navigation";
 import { cn } from "@/lib/utils";
 
 const navItems = [
-  { href: "/", label: "Home" },
-  { href: "/projects", label: "Projects" },
-  { href: "/contact", label: "Contact" },
+  { href: "/", label: "ホーム" },
+  { href: "/#services", label: "サービス" },
+  { href: "/projects", label: "実績" },
+  { href: "/contact", label: "相談" },
 ];
 
 export default function Navigation() {

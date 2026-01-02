@@ -5,30 +5,25 @@ import SectionWrapper from "@/components/common/section-wrapper";
 export default function Hero() {
   return (
     <SectionWrapper className="py-24 md:py-32">
-      <div className="text-center space-y-8">
-        <div className="space-y-4">
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tight">
-            野村 浩平
-          </h1>
-          <p className="text-xl md:text-2xl text-muted-foreground font-medium">
-            AI効率化エンジニア
-          </p>
-        </div>
-
-        <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto">
-          中小企業向けAI効率化ツール開発。<br />
-          非エンジニアでも導入可能な業務効率化ソリューションを提供。
+      <div className="max-w-3xl">
+        <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-8">
+          中小企業の『時間』を<br />
+          <span className="text-primary">AIで創出する。</span>
+        </h1>
+        <p className="text-lg md:text-xl text-muted-foreground mb-12 leading-relaxed">
+          AI効率化ツール開発を専門とするエンジニア、野村 幸平のポートフォリオ。<br />
+          複雑な業務をシンプルに、属人化した作業を自動に。<br />
+          貴社の成長を加速させる最適なソリューションを提供します。
         </p>
-
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-4">
+        <div className="flex flex-col sm:flex-row gap-4">
           <Button asChild size="lg">
-            <Link href="/projects">
-              プロジェクトを見る
+            <Link href="/contact">
+              無料で相談する
             </Link>
           </Button>
           <Button asChild size="lg" variant="outline">
-            <Link href="/contact">
-              お問い合わせ
+            <Link href="/projects">
+              実績を見る
             </Link>
           </Button>
         </div>

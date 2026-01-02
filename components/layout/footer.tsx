@@ -41,7 +41,7 @@ export default function Footer() {
 
           {/* Copyright */}
           <p className="text-sm text-muted-foreground">
-            © {currentYear} 野村 浩平. All rights reserved.
+            © {currentYear} 野村 幸平. All rights reserved.
           </p>
         </div>
       </div>
