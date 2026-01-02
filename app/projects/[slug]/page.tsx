@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import TechBadge from "@/components/common/tech-badge";
 import { getProjectBySlug, getAdjacentProjects, getAllProjects } from "@/lib/projects";
-import { ArrowLeft, ExternalLink, Github } from "lucide-react";
+import { ExternalLink, Github } from "lucide-react";
 
 interface ProjectDetailPageProps {
   params: {
@@ -46,16 +46,6 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
 
   return (
     <div className="container mx-auto px-4 py-16 max-w-4xl">
-      {/* Back Button */}
-      <div className="mb-8">
-        <Button asChild variant="ghost">
-          <Link href="/projects">
-            <ArrowLeft className="mr-2 h-4 w-4" />
-            ツール一覧に戻る
-          </Link>
-        </Button>
-      </div>
-
       {/* Main Image */}
       <div className="relative aspect-video w-full mb-8 rounded-lg overflow-hidden bg-muted">
         <Image
