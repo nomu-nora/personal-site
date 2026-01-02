@@ -6,20 +6,31 @@ import Navigation from "./navigation";
 
 export default function Header() {
   const pathname = usePathname();
-  // /projects/[slug] のみマッチ（/projects は除外）
+  const isProjectsPage = pathname === "/projects";
   const isProjectDetailPage = pathname?.startsWith("/projects/") && pathname !== "/projects";
 
-  if (isProjectDetailPage) {
+  // /projects または /projects/[slug] の場合はシンプルヘッダー
+  if (isProjectsPage || isProjectDetailPage) {
     return (
       <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
         <div className="container mx-auto px-4 h-16 flex items-center max-w-7xl">
-          <Link
-            href="/"
-            className="flex items-center gap-2 font-medium hover:text-primary transition-colors"
-          >
-            <span className="text-xl">🏠</span>
-            <span>ホームに戻る</span>
-          </Link>
+          {isProjectsPage ? (
+            <Link
+              href="/"
+              className="flex items-center gap-2 font-medium hover:text-primary transition-colors"
+            >
+              <span className="text-xl">🏠</span>
+              <span>ホームに戻る</span>
+            </Link>
+          ) : (
+            <Link
+              href="/projects"
+              className="flex items-center gap-2 font-medium hover:text-primary transition-colors"
+            >
+              <span className="text-xl">←</span>
+              <span>ツール一覧に戻る</span>
+            </Link>
+          )}
         </div>
       </header>
     );

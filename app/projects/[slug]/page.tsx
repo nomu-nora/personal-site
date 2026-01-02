@@ -51,7 +51,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
         <Button asChild variant="ghost">
           <Link href="/projects">
             <ArrowLeft className="mr-2 h-4 w-4" />
-            プロジェクト一覧に戻る
+            ツール一覧に戻る
           </Link>
         </Button>
       </div>
@@ -147,12 +147,12 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
 
       {/* Navigation to Previous/Next Projects */}
       <div className="border-t pt-8">
-        <h2 className="text-2xl font-bold mb-4">他のプロジェクト</h2>
+        <h2 className="text-2xl font-bold mb-4">他のツール</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {prev && (
             <Card className="hover:shadow-lg transition-shadow">
               <CardContent className="p-6">
-                <p className="text-sm text-muted-foreground mb-2">← 前のプロジェクト</p>
+                <p className="text-sm text-muted-foreground mb-2">← 前のツール</p>
                 <Link href={`/projects/${prev.slug}`} className="font-semibold hover:text-primary">
                   {prev.title}
                 </Link>
@@ -162,7 +162,7 @@ export default async function ProjectDetailPage({ params }: ProjectDetailPagePro
           {next && (
             <Card className="hover:shadow-lg transition-shadow">
               <CardContent className="p-6">
-                <p className="text-sm text-muted-foreground mb-2">次のプロジェクト →</p>
+                <p className="text-sm text-muted-foreground mb-2">次のツール →</p>
                 <Link href={`/projects/${next.slug}`} className="font-semibold hover:text-primary">
                   {next.title}
                 </Link>
