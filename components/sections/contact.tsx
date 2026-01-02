@@ -167,6 +167,43 @@ export default function Contact() {
             </Button>
           </form>
         )}
+
+        <div className="mt-12 text-center">
+          <p className="text-sm text-muted-foreground mb-4">
+            各種SNSでも繋がりましょう
+          </p>
+          <div className="flex justify-center gap-4">
+            <a
+              href="https://note.com/your-account"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+              aria-label="note"
+            >
+              note
+            </a>
+            <span className="text-muted-foreground">•</span>
+            <a
+              href="https://twitter.com/your-account"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+              aria-label="X (Twitter)"
+            >
+              X
+            </a>
+            <span className="text-muted-foreground">•</span>
+            <a
+              href="https://github.com/your-account"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-muted-foreground hover:text-foreground transition-colors"
+              aria-label="GitHub"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
       </div>
     </SectionWrapper>
   );
