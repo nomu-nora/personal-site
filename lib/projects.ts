@@ -1,6 +1,9 @@
 import type { Project } from "@/types";
 import projectsData from "@/data/projects.json";
 
+// Re-export Project type for convenience
+export type { Project };
+
 /**
  * 全プロジェクトを取得
  */
