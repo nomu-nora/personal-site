@@ -3,7 +3,7 @@ import About from "@/components/sections/about";
 import Services from "@/components/sections/services";
 import Simulator from "@/components/sections/simulator";
 import FeaturedProjects from "@/components/sections/featured-projects";
-import CTA from "@/components/sections/cta";
+import Contact from "@/components/sections/contact";
 
 export default function Home() {
   return (
@@ -11,9 +11,9 @@ export default function Home() {
       <Hero />
       <About />
       <Services />
-      <Simulator />
       <FeaturedProjects />
-      <CTA />
+      <Simulator />
+      <Contact />
     </>
   );
 }

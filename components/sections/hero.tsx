@@ -17,7 +17,7 @@ export default function Hero() {
         </p>
         <div className="flex flex-col sm:flex-row gap-4">
           <Button asChild size="lg">
-            <Link href="/contact">
+            <Link href="#contact">
               無料で相談する
             </Link>
           </Button>
