@@ -8,7 +8,7 @@ const navItems = [
   { href: "/", label: "ホーム" },
   { href: "/#services", label: "サービス" },
   { href: "/projects", label: "実績" },
-  { href: "/contact", label: "相談" },
+  { href: "/contact", label: "お問い合わせ" },
 ];
 
 export default function Navigation() {
